@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "@faker-js/faker": "^10.6.0",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "chalk": "^6.0.0",
     "meow": "^14.1.0",
     "ora": "^9.4.1",
